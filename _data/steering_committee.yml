@@ -129,7 +129,7 @@
   image: luciano_baresi.jpg
   homepage: http://home.deib.polimi.it/baresi/
   affiliation: Politecnico di Milano, Italy
-  position: General Chair 2028, Immediate Past Steering Committee Chair.
+  position: General Chair 2028, Immediate Past SC chair, EiC PACM-SE.
 
 #- firstname: Nenad 
 #  lastname: Medvidovic 
@@ -276,14 +276,14 @@
   image: julia.jpeg
   homepage: https://who.paris.inria.fr/Julia.Lawall/
   affiliation: INRIA, France
-  position: PC Chair 2026
+  position: PC Chair 2026, Senior Editor PACM-SE
   
 - firstname: Christoph
   lastname: Treude
   image: ctreude.jpeg
   homepage: https://ctreude.ca/
   affiliation: Singapore Management University, Singapore
-  position: PC Chair 2026 
+  position: PC Chair 2026, Senior Editor PACM-SE
 
 - firstname: Zhi
   lastname: Jin
@@ -304,28 +304,28 @@
   image: pradel.jpg
   homepage: https://software-lab.org/people/Michael_Pradel.html
   affiliation: University of Stuttgart, Germany
-  position: PC Chair 2027
+  position: PC Chair 2027, Assoc Editor PACM-SE
   
 - firstname: Baishakhi
   lastname: Ray
   image: baishakhi.jpg
   homepage: https://www.rayb.info/
   affiliation: Columbia University, USA
-  position: PC Chair 2027
+  position: PC Chair 2027, Assoc Editor PACM-SE
 
 - firstname: Claire
   lastname: Le Goues
   image: claire.jpeg
   homepage: https://clairelegoues.com/
   affiliation: Carnegie Mellon University, USA
-  position: PC Chair 2028
+  position: PC Chair 2028, Asst Editor PACM-SE
 
 - firstname: Zhenchang
   lastname: Xing
   image: zhenchang.jpg
   homepage: https://comp.anu.edu.au/people/zhenchang-xing/
   affiliation: CSIRO and ANU, Australia
-  position: PC Chair 2028
+  position: PC Chair 2028, Asst Editor PACM-SE
   
 - firstname: Leonardo
   lastname: Mariani
